@@ -9,7 +9,7 @@ const Aboutus = () => {
             <Card
               number="01"
               sub="Causes"
-              body="We support education, healthcare, and poverty reduction."
+              body="We support education, healthcare and poverty reduction."
               link="See Proof"
             />
             <Card
